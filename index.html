@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contador</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      body {
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+      }
+      button {
+        font-size: 80px;
+        width: 120px;
+      }
+    </style>
+  </head>
+  <body>
+    <button onclick="mais(this)">0</button>
+    <script>
+      function mais(btn) {
+        let numero = +btn.innerText;
+        btn.innerText = ++numero;
+      }
+    </script>
+  </body>
+</html>
